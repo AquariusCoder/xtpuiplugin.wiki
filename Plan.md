@@ -5,7 +5,7 @@ This are three template types:
 2. pane plugin
 3. view plugin
 
-time: 7/9/2015 
+time: 7/9/2015                                         
 complete: 7/10/2015
 
 ## ribbon bar & command trigger
